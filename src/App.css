@@ -1,0 +1,159 @@
+/* 🌌 Fondo general */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* Contenedor principal */
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* 👈 que comience arriba */
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  box-sizing: border-box;
+}
+
+/* Card estilo CV */
+.card {
+  background: #1c1f26;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  max-width: 850px; /* 👈 más ancha */
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Avatar */
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;       /* círculo */
+  object-fit: cover;        /* ajusta sin deformar */
+  object-position: center;
+  border: 5px solid #2ea3f2;
+  box-shadow: 0 0 25px rgba(46, 163, 242, 0.8);
+  display: block;
+  margin: -80px auto 25px auto; /* 👈 sube un poco, deja aire abajo */
+}
+
+/* Nombre y rol */
+.name {
+  margin: 1rem 0 0.7rem;
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.role {
+  color: #cccccc;
+  margin-bottom: 2.5rem;
+  font-size: 1.2rem;
+}
+
+/* Secciones */
+section {
+  margin-bottom: 3rem; /* 👈 más aire entre secciones */
+  text-align: left;
+}
+
+h2 {
+  border-bottom: 2px solid #2ea3f2;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: #2ea3f2;
+}
+
+/* Experiencia y trabajos */
+.job {
+  margin-bottom: 2rem;
+}
+
+.job h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.job span {
+  display: block;
+  font-size: 0.95rem;
+  color: #999;
+  margin-bottom: 0.6rem;
+}
+
+.job p {
+  margin: 0;
+  color: #ddd;
+  font-size: 1rem;
+}
+
+/* --------- RESPONSIVE --------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .card {
+    padding: 2rem 1.5rem;
+  }
+
+  .avatar {
+    width: 120px;
+    height: 120px;
+    margin: -60px auto 20px auto;
+  }
+
+  .name {
+    font-size: 2rem;
+  }
+
+  .role {
+    font-size: 1rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem 1rem;
+  }
+
+  .avatar {
+    width: 100px;
+    height: 100px;
+    margin: -50px auto 15px auto;
+  }
+
+  .name {
+    font-size: 1.6rem;
+  }
+
+  .role {
+    font-size: 0.95rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  .job h3 {
+    font-size: 1rem;
+  }
+
+  .job span {
+    font-size: 0.85rem;
+  }
+
+  .job p {
+    font-size: 0.9rem;
+  }
+}
